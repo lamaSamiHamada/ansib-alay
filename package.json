@@ -1,0 +1,30 @@
+{
+  "name": "ansib-alay",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:share": "vite build --config vite.share.config.js && node scripts/finish-share.mjs",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "test": "node --test src/engine/engine.test.js src/engine/twoPlayer.test.js src/online/online.test.js"
+  },
+  "dependencies": {
+    "peerjs": "^1.5.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@rolldown/binding-linux-x64-gnu": "^1.6.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.98.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
