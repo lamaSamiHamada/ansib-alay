@@ -45,6 +45,14 @@ export default function Home({ onStart, onTwoPlayer, progress, onReset }) {
             <button onClick={onReset} className="tap-target px-5 py-3 rounded-2xl bg-slate-800/80 hover:bg-slate-700 text-slate-200 border border-white/10 transition">
               إعادة التقدم
             </button>
+            <a
+              href="https://github.com/lamaSamiHamada/ansib-alay"
+              target="_blank"
+              rel="noreferrer"
+              className="tap-target inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-slate-800/80 hover:bg-slate-700 text-slate-200 border border-white/10 transition"
+            >
+              <span>💻</span><span>صفحة المشروع على GitHub</span>
+            </a>
           </div>
           <p className="mt-6 text-xs text-slate-400 leading-6 border-t border-white/10 pt-4">
             ⚠️ تنبيه: هذه اللعبة للتوعية والتعليم فقط. كل الشخصيات والأسرار وهمية، ولا تهدف لتعليم استغلال الناس بل لحمايتهم.
